@@ -1,0 +1,6 @@
+slprj/
+results/
+*.slxc
+*.asv
+*.autosave
+*.original
