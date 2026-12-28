@@ -62,4 +62,6 @@ To try one case by hand, change the test settings at the top of `bms_params.m`, 
 
 ## References
 
-G. L. Plett, *Battery Management Systems*, vol. I and II, Artech House, 2015. CATL, *CB310 280 Ah LFP cell specification*, Rev 1.0.
+- G. L. Plett, *Battery Management Systems*, vol. I (Battery Modeling) and vol. II (Equivalent-Circuit Methods), Artech House, 2015.
+- CATL, *CB310 280 Ah LFP cell specification*, Rev 1.0.
+- R. Gray and C. Vagg, *280 Ah prismatic LFP cell: characterisation and aging data*, 2026, [doi:10.5281/zenodo.20813753](https://doi.org/10.5281/zenodo.20813753). Not used yet: planned for the identification on real data.
